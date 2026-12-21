@@ -1,0 +1,36 @@
+{
+  "apiVersion": 2,
+  "minAppVersion": "0.13.6",
+  "baseUrl": "https://raw.githubusercontent.com/arniar-mk/jfox-sources/main/dist",
+  "sources": [
+    {
+      "key": "jable",
+      "entry": "adapters/jable.ts",
+      "version": "1.2.0",
+      "baseUrl": "https://jable.tv",
+      "domains": ["jable.tv"]
+    },
+    {
+      "key": "missav",
+      "entry": "adapters/missav.ts",
+      "version": "1.4.0",
+      "baseUrl": "https://missav.ai",
+      "domains": ["missav.ai"]
+    },
+    {
+      "key": "av123",
+      "entry": "adapters/av123.ts",
+      "version": "1.4.0",
+      "baseUrl": "https://123av.com",
+      "domains": ["123av.com", "sadie-shop.site"]
+    },
+    {
+      "key": "supjav",
+      "entry": "adapters/supjav.ts",
+      "version": "1.1.0",
+      "published": false,
+      "baseUrl": "https://supjav.com",
+      "domains": ["supjav.com", "lk1.supremejav.com"]
+    }
+  ]
+}

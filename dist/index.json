@@ -1,0 +1,32 @@
+{
+  "apiVersion": 2,
+  "sources": [
+    {
+      "key": "jable",
+      "name": "JableTV",
+      "version": "1.2.0",
+      "minAppVersion": "0.13.6",
+      "apiVersion": 2,
+      "url": "https://raw.githubusercontent.com/arniar-mk/jfox-sources/main/dist/jable.js",
+      "sha256": "bfb4ae7126b0867fd3e9e224716f21e1460ed09788dac6d49c1fac8b53299bfb"
+    },
+    {
+      "key": "missav",
+      "name": "MissAV",
+      "version": "1.4.0",
+      "minAppVersion": "0.13.6",
+      "apiVersion": 2,
+      "url": "https://raw.githubusercontent.com/arniar-mk/jfox-sources/main/dist/missav.js",
+      "sha256": "ebdc8bf05a123019ea3295759a19e916a8bb5fddb75650f8f2a23408a0fc7265"
+    },
+    {
+      "key": "av123",
+      "name": "123AV",
+      "version": "1.4.0",
+      "minAppVersion": "0.13.6",
+      "apiVersion": 2,
+      "url": "https://raw.githubusercontent.com/arniar-mk/jfox-sources/main/dist/av123.js",
+      "sha256": "a7739c14457ab27fe3ac20d6f72ae8ddd117d1d9a7bd56d31cc6d7a13b7f0042"
+    }
+  ]
+}
