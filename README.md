@@ -41,11 +41,11 @@ For quick local live testing before pushing to GitHub, stop `pnpm dev:live`, run
 
 1. Push this directory to your own GitHub repository (for example `https://github.com/arniar-mk/jfox-sources`).
 2. If you use a different GitHub username/repo/branch, update `baseUrl` in `config/sources.json` and run `pnpm build` (or run `pnpm build -- --base-url=https://raw.githubusercontent.com/<user>/<repo>/main/dist`).
-3. In JFox → **来源 (Sources)** → **添加来源 (Add source)**, paste:
+3. In JFox, open **Sources**, paste this under **Add sources**, and choose **Check**:
    ```text
    https://raw.githubusercontent.com/arniar-mk/jfox-sources/main/dist/index.json
    ```
-4. When a site changes its domain or HTML layout, update `config/sources.json` (bump `version`) and/or `adapters/<key>.ts`, run `pnpm verify`, and push. Users click **检查更新 (Check updates)** in JFox to upgrade cleanly.
+4. When a site changes its domain or HTML layout, update `config/sources.json` (bump `version`) and/or `adapters/<key>.ts`, run `pnpm verify`, and push. Users click **Check for updates** in JFox to upgrade cleanly.
 
 ## Adding a New Source
 
